@@ -1,0 +1,5 @@
+2026-03-05 12:54:56 [INFO]: Test: Full checkout flow - started
+2026-03-05 12:54:56 [INFO]: Navigating to Sauce Demo home page
+2026-03-05 12:54:56 [INFO]: Navigating to https://sauce-demo.myshopify.com/
+2026-03-05 12:55:22 [INFO]: Getting all products
+2026-03-05 12:55:22 [INFO]: Adding 1 item(s) to cart

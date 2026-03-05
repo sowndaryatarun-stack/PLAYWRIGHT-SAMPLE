@@ -1,0 +1,4 @@
+2026-03-05 12:57:26 [INFO]: Test: Add product to cart - started
+2026-03-05 12:57:26 [INFO]: Navigating to Sauce Demo home page
+2026-03-05 12:57:26 [INFO]: Navigating to https://sauce-demo.myshopify.com/
+2026-03-05 12:57:34 [INFO]: Test: Add product to cart - completed

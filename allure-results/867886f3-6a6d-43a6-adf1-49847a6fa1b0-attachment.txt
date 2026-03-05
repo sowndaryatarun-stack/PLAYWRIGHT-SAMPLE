@@ -1,0 +1,4 @@
+2026-03-03 17:17:07 [INFO]: Navigating to Playwright homepage before each test
+2026-03-03 17:17:10 [INFO]: Test: get started link - started
+2026-03-03 17:17:11 [INFO]: Test: get started link - completed
+2026-03-03 17:17:11 [INFO]: Closing the page after each test

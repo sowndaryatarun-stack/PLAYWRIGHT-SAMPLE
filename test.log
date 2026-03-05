@@ -1,0 +1,150 @@
+2026-03-03 16:54:06 [INFO]: Navigating to Playwright homepage before each test
+2026-03-03 16:54:06 [INFO]: Navigating to Playwright homepage before each test
+2026-03-03 16:54:10 [INFO]: Test: get started link - started
+2026-03-03 16:54:10 [INFO]: Test: has title - started
+2026-03-03 16:54:11 [INFO]: Test: has title - completed
+2026-03-03 16:54:11 [INFO]: Closing the page after each test
+2026-03-03 16:54:11 [INFO]: Test: get started link - completed
+2026-03-03 16:54:11 [INFO]: Closing the page after each test
+2026-03-03 16:56:31 [INFO]: Navigating to Playwright homepage before each test
+2026-03-03 16:56:31 [INFO]: Navigating to Playwright homepage before each test
+2026-03-03 16:56:32 [INFO]: Test: get started link - started
+2026-03-03 16:56:32 [INFO]: Test: has title - started
+2026-03-03 16:56:32 [INFO]: Test: has title - completed
+2026-03-03 16:56:32 [INFO]: Closing the page after each test
+2026-03-03 16:56:32 [INFO]: Test: get started link - completed
+2026-03-03 16:56:32 [INFO]: Closing the page after each test
+2026-03-03 17:17:07 [INFO]: Navigating to Playwright homepage before each test
+2026-03-03 17:17:07 [INFO]: Navigating to Playwright homepage before each test
+2026-03-03 17:17:10 [INFO]: Test: get started link - started
+2026-03-03 17:17:10 [INFO]: Test: has title - started
+2026-03-03 17:17:10 [INFO]: Test: has title - completed
+2026-03-03 17:17:10 [INFO]: Closing the page after each test
+2026-03-03 17:17:11 [INFO]: Test: get started link - completed
+2026-03-03 17:17:11 [INFO]: Closing the page after each test
+2026-03-03 17:27:46 [INFO]: Test: add to cart and checkout - started
+2026-03-03 17:27:46 [INFO]: Test: launchapp verify - started
+2026-03-03 17:39:23 [INFO]: Test: launchapp verify - started
+2026-03-03 17:39:25 [INFO]: Test: launchapp verify - completed
+2026-03-03 17:40:22 [INFO]: Test: add to cart and checkout - started
+2026-03-03 17:40:52 [INFO]: Closing the page after each test
+2026-03-03 17:45:23 [INFO]: Test: add to cart and checkout - started
+2026-03-03 17:45:53 [INFO]: Closing the page after each test
+2026-03-03 17:46:28 [INFO]: Test: add to cart and checkout - started
+2026-03-03 17:46:29 [INFO]: Test: add to cart and checkout - completed
+2026-03-03 17:46:29 [INFO]: Closing the page after each test
+2026-03-03 17:46:52 [INFO]: Test: add to cart and checkout - started
+2026-03-03 17:47:57 [INFO]: Test: add to cart and checkout - completed
+2026-03-03 17:47:57 [INFO]: Closing the page after each test
+2026-03-05 12:49:39 [INFO]: Test: Full checkout flow - started
+2026-03-05 12:49:39 [INFO]: Navigating to Sauce Demo home page
+2026-03-05 12:49:39 [INFO]: Navigating to https://sauce-demo.myshopify.com/
+2026-03-05 12:49:39 [INFO]: Test: Navigate to home - started
+2026-03-05 12:49:39 [INFO]: Navigating to Sauce Demo home page
+2026-03-05 12:49:39 [INFO]: Navigating to https://sauce-demo.myshopify.com/
+2026-03-05 12:49:39 [INFO]: Test: Add product to cart - started
+2026-03-05 12:49:39 [INFO]: Navigating to Sauce Demo home page
+2026-03-05 12:49:39 [INFO]: Navigating to https://sauce-demo.myshopify.com/
+2026-03-05 12:49:39 [INFO]: Test: Add to cart and checkout - started
+2026-03-05 12:49:39 [INFO]: Navigating to Sauce Demo home page
+2026-03-05 12:49:39 [INFO]: Navigating to https://sauce-demo.myshopify.com/
+2026-03-05 12:49:44 [INFO]: Getting all products
+2026-03-05 12:49:44 [INFO]: Getting all products
+2026-03-05 12:49:44 [INFO]: Found 5 products
+2026-03-05 12:49:44 [INFO]: Adding 1 item(s) to cart
+2026-03-05 12:49:44 [INFO]: Getting all products
+2026-03-05 12:49:44 [INFO]: Getting home page title
+2026-03-05 12:49:44 [INFO]: Getting product title
+2026-03-05 12:49:44 [INFO]: Product selected: 
+2026-03-05 12:49:44 [INFO]: Adding 1 item(s) to cart
+2026-03-05 12:49:44 [INFO]: Test: Navigate to home - completed
+2026-03-05 12:49:44 [INFO]: Clicking product: 
+        
+          
+            
+            
+            
+          
+          
+        
+      
+2026-03-05 12:49:44 [INFO]: Checking if Add to Cart button is visible
+2026-03-05 12:54:55 [INFO]: Test: Add to cart and checkout - started
+2026-03-05 12:54:55 [INFO]: Navigating to Sauce Demo home page
+2026-03-05 12:54:55 [INFO]: Navigating to https://sauce-demo.myshopify.com/
+2026-03-05 12:54:56 [INFO]: Test: Navigate to home - started
+2026-03-05 12:54:56 [INFO]: Navigating to Sauce Demo home page
+2026-03-05 12:54:56 [INFO]: Navigating to https://sauce-demo.myshopify.com/
+2026-03-05 12:54:56 [INFO]: Test: Full checkout flow - started
+2026-03-05 12:54:56 [INFO]: Navigating to Sauce Demo home page
+2026-03-05 12:54:56 [INFO]: Navigating to https://sauce-demo.myshopify.com/
+2026-03-05 12:54:56 [INFO]: Test: Add product to cart - started
+2026-03-05 12:54:56 [INFO]: Navigating to Sauce Demo home page
+2026-03-05 12:54:56 [INFO]: Navigating to https://sauce-demo.myshopify.com/
+2026-03-05 12:54:59 [INFO]: Getting home page title
+2026-03-05 12:54:59 [INFO]: Test: Navigate to home - completed
+2026-03-05 12:55:00 [INFO]: Getting all products
+2026-03-05 12:55:00 [INFO]: Found 5 products
+2026-03-05 12:55:00 [INFO]: Getting product title
+2026-03-05 12:55:00 [INFO]: Product selected: 
+2026-03-05 12:55:00 [INFO]: Adding 1 item(s) to cart
+2026-03-05 12:55:22 [INFO]: Getting all products
+2026-03-05 12:55:22 [INFO]: Clicking product: 
+        
+          
+            
+            
+            
+          
+          
+        
+      
+2026-03-05 12:55:22 [INFO]: Checking if Add to Cart button is visible
+2026-03-05 12:55:22 [INFO]: Getting all products
+2026-03-05 12:55:22 [INFO]: Adding 1 item(s) to cart
+2026-03-05 12:56:16 [INFO]: Test: launchapp verify - started
+2026-03-05 12:56:16 [INFO]: Test: add to cart and checkout - started
+2026-03-05 12:56:18 [INFO]: Test: launchapp verify - completed
+2026-03-05 12:56:18 [INFO]: Closing the page after each test
+2026-03-05 12:56:18 [INFO]: Test: add to cart and checkout - completed
+2026-03-05 12:56:18 [INFO]: Closing the page after each test
+2026-03-05 12:57:26 [INFO]: Test: Full checkout flow - started
+2026-03-05 12:57:26 [INFO]: Navigating to Sauce Demo home page
+2026-03-05 12:57:26 [INFO]: Navigating to https://sauce-demo.myshopify.com/
+2026-03-05 12:57:26 [INFO]: Test: Add to cart and checkout - started
+2026-03-05 12:57:26 [INFO]: Navigating to Sauce Demo home page
+2026-03-05 12:57:26 [INFO]: Navigating to https://sauce-demo.myshopify.com/
+2026-03-05 12:57:26 [INFO]: Test: Add product to cart - started
+2026-03-05 12:57:26 [INFO]: Navigating to Sauce Demo home page
+2026-03-05 12:57:26 [INFO]: Navigating to https://sauce-demo.myshopify.com/
+2026-03-05 12:57:26 [INFO]: Test: Navigate to home - started
+2026-03-05 12:57:26 [INFO]: Navigating to Sauce Demo home page
+2026-03-05 12:57:26 [INFO]: Navigating to https://sauce-demo.myshopify.com/
+2026-03-05 12:57:30 [INFO]: Getting home page title
+2026-03-05 12:57:30 [INFO]: Test: Navigate to home - completed
+2026-03-05 12:57:33 [INFO]: Added product to cart
+2026-03-05 12:57:33 [INFO]: Verifying checkout page loaded
+2026-03-05 12:57:33 [INFO]: Test: Full checkout flow - completed
+2026-03-05 12:57:34 [INFO]: Added product to cart
+2026-03-05 12:57:34 [INFO]: Test: Add to cart and checkout - completed
+2026-03-05 12:57:34 [INFO]: Test: Add product to cart - completed
+2026-03-05 13:03:05 [INFO]: Test: Add to cart and checkout - started
+2026-03-05 13:03:05 [INFO]: Navigating to Sauce Demo home page
+2026-03-05 13:03:05 [INFO]: Navigating to https://sauce-demo.myshopify.com/
+2026-03-05 13:03:05 [INFO]: Test: Navigate to home - started
+2026-03-05 13:03:05 [INFO]: Navigating to Sauce Demo home page
+2026-03-05 13:03:05 [INFO]: Navigating to https://sauce-demo.myshopify.com/
+2026-03-05 13:03:05 [INFO]: Test: Add product to cart - started
+2026-03-05 13:03:05 [INFO]: Navigating to Sauce Demo home page
+2026-03-05 13:03:05 [INFO]: Navigating to https://sauce-demo.myshopify.com/
+2026-03-05 13:03:05 [INFO]: Test: Full checkout flow - started
+2026-03-05 13:03:05 [INFO]: Navigating to Sauce Demo home page
+2026-03-05 13:03:05 [INFO]: Navigating to https://sauce-demo.myshopify.com/
+2026-03-05 13:03:10 [INFO]: Getting home page title
+2026-03-05 13:03:10 [INFO]: Test: Navigate to home - completed
+2026-03-05 13:03:13 [INFO]: Added product to cart
+2026-03-05 13:03:13 [INFO]: Verifying checkout page loaded
+2026-03-05 13:03:13 [INFO]: Test: Full checkout flow - completed
+2026-03-05 13:03:13 [INFO]: Added product to cart
+2026-03-05 13:03:13 [INFO]: Test: Add to cart and checkout - completed
+2026-03-05 13:03:14 [INFO]: Test: Add product to cart - completed

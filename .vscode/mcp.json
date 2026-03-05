@@ -1,0 +1,19 @@
+{
+	"servers": {
+		"playwright": {
+			"command": "npx",
+			"args": [
+				"@playwright/mcp@latest"
+			],
+			"type": "stdio"
+		},
+		"playwright-custom-mcp": {
+			"command": "node",
+			"args": [
+				"dist/index.js"
+			],
+			"type": "stdio"
+		}
+	},
+	"inputs": []
+}

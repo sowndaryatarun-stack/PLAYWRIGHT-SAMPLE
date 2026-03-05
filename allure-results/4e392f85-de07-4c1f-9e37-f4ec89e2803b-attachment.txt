@@ -1,0 +1,3 @@
+2026-03-03 17:46:28 [INFO]: Test: add to cart and checkout - started
+2026-03-03 17:46:29 [INFO]: Test: add to cart and checkout - completed
+2026-03-03 17:46:29 [INFO]: Closing the page after each test

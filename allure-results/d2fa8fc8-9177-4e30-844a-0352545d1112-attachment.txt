@@ -1,0 +1,15 @@
+2026-03-05 12:49:39 [INFO]: Test: Add to cart and checkout - started
+2026-03-05 12:49:39 [INFO]: Navigating to Sauce Demo home page
+2026-03-05 12:49:39 [INFO]: Navigating to https://sauce-demo.myshopify.com/
+2026-03-05 12:49:44 [INFO]: Getting all products
+2026-03-05 12:49:44 [INFO]: Clicking product: 
+        
+          
+            
+            
+            
+          
+          
+        
+      
+2026-03-05 12:49:44 [INFO]: Checking if Add to Cart button is visible

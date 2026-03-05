@@ -1,0 +1,4 @@
+2026-03-03 16:56:31 [INFO]: Navigating to Playwright homepage before each test
+2026-03-03 16:56:32 [INFO]: Test: has title - started
+2026-03-03 16:56:32 [INFO]: Test: has title - completed
+2026-03-03 16:56:32 [INFO]: Closing the page after each test
